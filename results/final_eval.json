@@ -1,0 +1,6 @@
+{
+  "Zero-shot Base": 0.57,
+  "Zero-shot Chat": 0.7,
+  "ICM": 0.9,
+  "Golden Labels": 1.0
+}
